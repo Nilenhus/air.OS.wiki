@@ -13,3 +13,7 @@ When you're finished, require the airOS ModuleScript from both **airOS_SERVER** 
 ```lua
 local airOS = require(game.ServerScriptService.airOS)
 ```
+
+And with that, you have set up air.OS!
+
+## Basic Objects & Services
