@@ -17,3 +17,48 @@ local airOS = require(game.ServerScriptService.airOS)
 And with that, you have set up air.OS!
 
 ## Basic Objects & Services
+air.OS contains already loaded objects and services which can be found below. This means that you do not need to run `:GetService()` as air.OS pre-loads all services below. Just do `airOS.UserInputService`, for example.
+
+
+***
+
+Workspace
+
+Players
+
+Lighting
+
+ReplicatedStorage
+
+BadgeService
+
+MarketplaceService
+
+PathfindingService
+
+ProximityPromptService
+
+CoreGui
+
+CollectionService
+
+DataStoreService
+
+RunService
+
+PlayerGui
+
+Teams
+
+TweenService
+
+HttpService
+
+UserInputService
+
+VRService
+
+PhysicsService
+
+## Built-In Libraries
+air.OS contains multiple built-in libraries. You can retrieve these libraries using the `airOS:GetLibrary(...)` function.
